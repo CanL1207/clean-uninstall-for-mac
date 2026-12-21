@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>clean uninstall for mac</string>
+  <key>CFBundleDisplayName</key><string>clean uninstall for mac</string>
+  <key>CFBundleExecutable</key><string>clean-uninstall</string>
+  <key>CFBundleIdentifier</key><string>app.cleanuninstall.mac</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleShortVersionString</key><string>1.0.1</string>
+  <key>CFBundleVersion</key><string>2</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+  <key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSArchitecturePriority</key><array><string>arm64</string></array>
+  <key>LSRequiresNativeExecution</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSSupportsAutomaticTermination</key><false/>
+  <key>NSSupportsSuddenTermination</key><false/>
+  <key>NSDownloadsFolderUsageDescription</key><string>用于核对你选择的下载目录中的应用程序。</string>
+  <key>NSDesktopFolderUsageDescription</key><string>用于核对你选择的桌面应用程序。</string>
+  <key>NSDocumentsFolderUsageDescription</key><string>用于核对你手动选择的应用程序。</string>
+  <key>NSRemovableVolumesUsageDescription</key><string>用于检查你从外接磁盘选择的应用程序。</string>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>macOS 应用程序</string>
+      <key>CFBundleTypeRole</key><string>Viewer</string>
+      <key>LSHandlerRank</key><string>None</string>
+      <key>LSItemContentTypes</key><array><string>com.apple.application-bundle</string></array>
+    </dict>
+  </array>
+</dict>
+</plist>

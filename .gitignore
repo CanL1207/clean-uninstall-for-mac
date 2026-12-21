@@ -1,0 +1,20 @@
+# Rust
+/target/
+
+# Local packaging and private development materials
+/dist/
+/dist-*/
+/outputs/
+/.local/
+*.app/
+*.dmg
+*.log
+.env
+.env.*
+
+# macOS and editors
+.DS_Store
+._*
+.idea/
+.vscode/
+*.swp

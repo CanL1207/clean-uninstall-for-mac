@@ -1,0 +1,39 @@
+[package]
+name = "clean-uninstall"
+version = "1.0.1"
+edition = "2024"
+rust-version = "1.88"
+description = "clean uninstall for mac · macOS 应用卸载与残留清理工具"
+publish = false
+
+[dependencies]
+libc = "0.2"
+dispatch2 = "0.3"
+base64 = "0.23"
+plist = "1.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+objc2 = "0.6"
+block2 = "0.6"
+objc2-foundation = "0.3.2"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = [
+    "std", "block2", "objc2-core-foundation", "NSApplication",
+    "NSWindow", "NSResponder", "NSView", "NSMenu", "NSMenuItem", "NSEvent",
+    "NSGraphicsContext", "NSBitmapImageRep", "NSImage", "NSImageRep",
+    "NSWorkspace", "NSRunningApplication", "NSAlert", "NSColor",
+    "NSOpenPanel", "NSSavePanel", "NSPanel", "NSPasteboard",
+    "NSScreen", "NSButton", "NSControl", "NSCell", "NSAppearance",
+    "NSGraphics", "NSDragging", "NSViewController"
+] }
+objc2-web-kit = { version = "0.3.2", default-features = false, features = [
+    "std", "block2", "objc2-app-kit", "objc2-core-foundation", "WKWebView",
+    "WKWebViewConfiguration", "WKUserContentController", "WKScriptMessageHandler",
+    "WKScriptMessage", "WKWebsiteDataStore", "WKFrameInfo", "WKPreferences",
+    "WKSnapshotConfiguration", "WKNavigationDelegate", "WKNavigationAction", "WKNavigation"
+] }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

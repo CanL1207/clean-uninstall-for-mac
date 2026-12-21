@@ -1,0 +1,5 @@
+Use case: logo-brand
+Asset type: minimalist macOS app icon, "clean uninstall for mac".
+Primary request: A single brilliantly simple geometric white glyph of a tilted rectangular eraser, divided into two solid white sections by one thin cobalt diagonal gap. The eraser has a clean horizontal contact edge, gently rounded corners, a single short underline extending to the right from its base. One visually balanced white pictogram, centered perfectly. Iconic, immediately legible silhouette at 16 pixels, rational Swiss geometry, mathematically precise flat vector finish.
+Composition: centered glyph occupying 62 percent of width and 60 percent of height. Square image with uniform full-bleed vivid cobalt blue (#1066F9) covering all four corners.
+Colors: exactly two completely flat colors only, pure white symbol on uniform solid blue. Absolutely no gradients, no shadow, no shine, no 3D effect, no texture, no stars, no decoration, no rounded square tile, no border, no mockups, no letters or text.

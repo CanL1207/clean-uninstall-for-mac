@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'nonce-clean-local-app'; base-uri 'none'; form-action 'none'; frame-src 'none'; connect-src 'none'">
+<title>clean uninstall for mac</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<div id="layout">
+  <aside aria-label="应用列表">
+    <div class="sidebar-top">
+      <div class="sidebar-title bar">
+        <h1>应用程序<span id="count"></span></h1>
+        <div class="buttons">
+          <button class="icon-btn" data-cmd="refresh" aria-label="刷新列表" title="刷新列表  ⌘R" data-icon="reload"></button>
+          <button class="icon-btn" data-cmd="choose" aria-label="添加应用" title="添加应用  ⌘O" data-icon="plus"></button>
+        </div>
+      </div>
+      <div class="searchbar">
+        <label id="search">
+          <span data-icon="search"></span>
+          <input type="search" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" id="query" aria-label="搜索应用名称或标识" placeholder="搜索应用">
+          <kbd>⌘F</kbd>
+        </label>
+        <button class="icon-btn sortbtn" data-cmd="sort" aria-haspopup="true" aria-expanded="false" id="sortButton" title="排序和筛选" aria-label="排序和筛选" data-icon="sort"></button>
+        <div id="sortMenu" class="popover" hidden></div>
+      </div>
+    </div>
+    <div id="apps" role="listbox" aria-label="可卸载应用"></div>
+    <div class="sidefoot bar">
+      <div class="buttons">
+      <button class="history-btn" data-cmd="lookup" title="按名称或标识检查已移除的应用"><span data-icon="search"></span>查找残留</button>
+      <span class="divider"></span>
+      <button class="history-btn" data-cmd="records"><span data-icon="history"></span>卸载记录<span id="recentCount"></span></button></div>
+      <button class="icon-btn" data-cmd="help" title="使用说明与权限  ⌘/" aria-label="使用说明与权限" data-icon="question"></button>
+    </div>
+  </aside>
+  <main id="content" aria-label="应用详情"></main>
+</div>
+<div id="drop" hidden><div><span data-icon="download"></span>松开以检查此应用</div></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<dialog id="busy" aria-labelledby="jobName">
+    <div class="job-icon" data-icon="trash"></div>
+    <h2 id="jobName">正在准备</h2>
+    <progress id="jobProgress"></progress>
+    <p id="jobInfo"></p>
+    <button class="secondary" id="stop" data-cmd="stop">停止</button>
+</dialog>
+<span class="visually-hidden" role="status" aria-live="polite" id="live"></span>
+<script nonce="clean-local-app">/*__JS__*/</script>
+</body>
+</html>
